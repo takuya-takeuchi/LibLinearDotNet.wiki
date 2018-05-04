@@ -12,15 +12,15 @@
 1. Change to liblinear directory
 1. Type the following code in a console:
 ```
-gcc -shared -fPIC svm.cpp -o liblinear.so
+gcc -shared -fPIC linear.cpp -o liblinear.so
 ```
 Or
 ```
-g++ -shared -fPIC svm.cpp -o liblinear.so
+g++ -shared -fPIC linear.cpp -o liblinear.so
 ```
 Or
 ```
-clang -shared -fPIC svm.cpp -o liblinear.so
+clang -shared -fPIC linear.cpp -o liblinear.so
 ```
 After this, ***liblinear.so*** will be generated in liblinear.
 
